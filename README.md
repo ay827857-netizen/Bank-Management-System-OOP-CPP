@@ -123,12 +123,34 @@ Records are stored as delimiter-separated text lines and loaded into objects whe
 - **Standard Library:** C++ Standard Library (STL)
 - **IDE:** Visual Studio
 
+كده؟
+
+## Requirements
+
+- Windows
+- Visual Studio with the **Desktop development with C++** workload.
+
 ## Installation & How to Run
 
 1. Clone or download the repository.
 2. Open `Bank-Management-System-OOP-CPP.sln` in Visual Studio.
-3. Build the solution.
-4. Run the application.
+3. Select a build configuration and platform (such as Debug and x64).
+4. Build the solution.
+5. Run the application.
+
+**Note:** Keep the required text data files in the application's working directory so the program can load and update its records.
+
+## Login & Usage
+
+1. Launch the application to open the Login Screen.
+2. Log in using an existing username and password from the provided user records.
+3. Navigate through the Main Menu to access the available modules:
+   - **Client Management:** Manage bank clients.
+   - **User Management:** Manage system users and their permissions.
+   - **Transactions:** Perform deposits, withdrawals, and transfers.
+   - **Login Activity Log:** Review login activity records.
+   - **Currency Exchange:** Browse currencies, update exchange rates, and calculate conversions.
+4. Select the logout option to end the current session.
 
 ## Project Purpose
 
