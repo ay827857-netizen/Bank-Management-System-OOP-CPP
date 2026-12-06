@@ -1,0 +1,44 @@
+﻿  Project3_BankSystem_UI.cpp
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(140,22): warning C4267: 'initializing': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(234,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(262,42): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(429,33): warning C4267: 'return': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(500,34): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(527,29): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsString.h(532,29): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsUser.h(172,9): warning C4240: nonstandard extension used: access to 'clsUser::stLoginRegisterRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+      F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsUser.h(45,9):
+      see declaration of 'clsUser::stLoginRegisterRecord'
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsBankClient.h(201,9): warning C4240: nonstandard extension used: access to 'clsBankClient::stRegisterTransferLogRecord' now defined to be 'public', previously it was defined to be 'private'
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+      F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsBankClient.h(170,9):
+      see declaration of 'clsBankClient::stRegisterTransferLogRecord'
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsTotalBalancesScreen.h(52,52): warning C4244: 'argument': conversion from 'double' to 'int', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsMainScreen.h(14,10): warning C4067: unexpected tokens following preprocessor directive - expected a newline
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsCurrencyCalculatorScreen.h(42,44): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  (compiling source file 'Project3_BankSystem_UI.cpp')
+  
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsBankClient.h(387,1): warning C4715: 'clsBankClient::Save': not all control paths return a value
+F:\Projects On GitHub\Project3_BankSystem_UI\Project3_BankSystem_UI\clsUser.h(336,1): warning C4715: 'clsUser::Save': not all control paths return a value
+  Project3_BankSystem_UI.vcxproj -> F:\Projects On GitHub\Project3_BankSystem_UI\x64\Debug\Project3_BankSystem_UI.exe
