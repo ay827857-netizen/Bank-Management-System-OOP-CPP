@@ -22,7 +22,7 @@
     <VCProjectVersion>17.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{a4494d5d-e56e-4966-8f9b-3031a9b8ccd7}</ProjectGuid>
-    <RootNamespace>Project3BankSystemUI</RootNamespace>
+    <RootNamespace>BankManagementSystemOOPCPP</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
@@ -123,7 +123,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="Project3_BankSystem_UI.cpp" />
+   <ClCompile Include="Bank-Management-System-OOP-CPP.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="clsAddNewClientScreen.h" />

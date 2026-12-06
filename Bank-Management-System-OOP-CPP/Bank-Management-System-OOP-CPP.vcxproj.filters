@@ -33,7 +33,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Project3_BankSystem_UI.cpp">
+    <ClCompile Include="Bank-Management-System-OOP-CPP.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
